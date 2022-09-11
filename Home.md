@@ -1,6 +1,6 @@
 ## Welcome to the API wiki!
 
-### Links:
+### Links
 * MariaDB Setup > https://mariadb.com/resources/blog/using-sqlalchemy-with-mariadb-connector-python-part-1/
 * YT Video > https://www.youtube.com/watch?v=lllB-78pkDQ&t=711s
 * SQL Alchemy Queries > https://docs.sqlalchemy.org/en/14/orm/query.html
